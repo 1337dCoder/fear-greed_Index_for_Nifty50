@@ -1,0 +1,1 @@
+# fear-greed_Index_for_Nifty50
