@@ -1,0 +1,12 @@
+venv/
+data/raw/
+data/processed/
+models/saved/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.ipynb_checkpoints/
+.streamlit/
+*.log
